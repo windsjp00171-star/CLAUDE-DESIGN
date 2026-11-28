@@ -1,7 +1,7 @@
 /* 自動產生，請不要手改：scripts/update_live.py 每小時由 GitHub Actions 更新。
    沒有這個檔、或內容是 null 時，網頁照樣顯示 data/projects.js 的內容。 */
 window.PORTFOLIO_LIVE = {
- "generatedAt": "2026-11-28T12:58Z",
+ "generatedAt": "2026-11-28T20:54Z",
  "projects": {
   "acts-survivors": {
    "commits": 204,
@@ -95,11 +95,11 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-11-27"
   },
   "repodoctor": {
-   "commits": 26,
+   "commits": 28,
    "notes": [
-    "每份報告附上「這次健檢的資料處理紀錄」",
-    "「隱私與安全」頁新增",
-    "首頁主按鈕下方加上信任標籤"
+    "隱私權政策與使用條款的「最後更新」日期停在 11/23，但之後加了 Groq、秒檢、徽章，改為 11/28；AI 分析…",
+    "出事處理手冊補上 Groq API key 的換法",
+    "自動檢查（.github/workflows/ci.yml）"
    ],
    "notesDate": "2026-11-28",
    "public": true,
@@ -128,7 +128,7 @@ window.PORTFOLIO_LIVE = {
   }
  },
  "totals": {
-  "commits": 3188,
+  "commits": 3193,
   "repos": 27
  }
 };
