@@ -1,7 +1,7 @@
 /* 自動產生，請不要手改：scripts/update_live.py 每小時由 GitHub Actions 更新。
    沒有這個檔、或內容是 null 時，網頁照樣顯示 data/projects.js 的內容。 */
 window.PORTFOLIO_LIVE = {
- "generatedAt": "2026-11-28T20:54Z",
+ "generatedAt": "2026-11-29T02:02Z",
  "projects": {
   "acts-survivors": {
    "commits": 204,
@@ -42,11 +42,11 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-11-28"
   },
   "course": {
-   "commits": 139,
+   "commits": 140,
    "notes": [
+    ".repodoctorignore",
     "新頁面「團隊程式健檢＋工作坊」（checkup.html）",
-    "半日資安課「常見的搭配」、首頁工具區與頁尾加上這一頁的入口；sitemap 補上",
-    "講師作品數跟作品集一致"
+    "半日資安課「常見的搭配」、首頁工具區與頁尾加上這一頁的入口；sitemap 補上"
    ],
    "notesDate": "2026-11-28",
    "public": true,
@@ -95,11 +95,11 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-11-27"
   },
   "repodoctor": {
-   "commits": 28,
+   "commits": 30,
    "notes": [
-    "隱私權政策與使用條款的「最後更新」日期停在 11/23，但之後加了 Groq、秒檢、徽章，改為 11/28；AI 分析…",
-    "出事處理手冊補上 Groq API key 的換法",
-    "自動檢查（.github/workflows/ci.yml）"
+    "首頁改版：標題改成講痛點；免登入秒檢變成主要入口（登入健檢私人專案改成次要按鈕）；右邊放一張範例報告預覽（分數、分類分…",
+    "拿 16 個真實專案健檢、逐條對答案後，修掉 4 類誤報",
+    ".repodoctorignore"
    ],
    "notesDate": "2026-11-28",
    "public": true,
@@ -117,9 +117,9 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-11-27"
   },
   "tianfu-diary": {
-   "commits": 216,
+   "commits": 217,
    "public": false,
-   "updated": "2026-11-07"
+   "updated": "2026-11-28"
   },
   "zone-games": {
    "commits": 76,
@@ -128,7 +128,7 @@ window.PORTFOLIO_LIVE = {
   }
  },
  "totals": {
-  "commits": 3193,
+  "commits": 3198,
   "repos": 27
  }
 };
