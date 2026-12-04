@@ -1,7 +1,7 @@
 /* 自動產生，請不要手改：scripts/update_live.py 每小時由 GitHub Actions 更新。
    沒有這個檔、或內容是 null 時，網頁照樣顯示 data/projects.js 的內容。 */
 window.PORTFOLIO_LIVE = {
- "generatedAt": "2026-12-04T08:32Z",
+ "generatedAt": "2026-12-04T09:40Z",
  "projects": {
   "acts-survivors": {
    "commits": 204,
@@ -58,12 +58,12 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-12-04"
   },
   "event-portal": {
-   "commits": 699,
+   "commits": 700,
    "public": false,
    "updated": "2026-12-04"
   },
   "finance": {
-   "commits": 223,
+   "commits": 226,
    "public": false,
    "updated": "2026-12-04"
   },
@@ -95,13 +95,13 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-11-27"
   },
   "repodoctor": {
-   "commits": 31,
+   "commits": 33,
    "notes": [
-    "首頁改版：標題改成講痛點；免登入秒檢變成主要入口（登入健檢私人專案改成次要按鈕）；右邊放一張範例報告預覽（分數、分類分…",
-    "拿 16 個真實專案健檢、逐條對答案後，修掉 4 類誤報",
-    ".repodoctorignore"
+    "報告頁「一次複製全部修復指令」",
+    "資料表上鎖（RLS）的判定分成兩種（使用者回報",
+    "範例報告跟著更新，總分改成照公式算出來的 59"
    ],
-   "notesDate": "2026-11-28",
+   "notesDate": "2026-12-04",
    "public": true,
    "updated": "2026-12-04"
   },
@@ -117,9 +117,9 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-11-27"
   },
   "tianfu-diary": {
-   "commits": 217,
+   "commits": 219,
    "public": false,
-   "updated": "2026-11-28"
+   "updated": "2026-12-04"
   },
   "zone-games": {
    "commits": 76,
@@ -128,7 +128,7 @@ window.PORTFOLIO_LIVE = {
   }
  },
  "totals": {
-  "commits": 3239,
+  "commits": 3248,
   "repos": 27
  }
 };
