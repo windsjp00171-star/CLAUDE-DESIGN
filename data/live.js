@@ -1,7 +1,7 @@
 /* 自動產生，請不要手改：scripts/update_live.py 每小時由 GitHub Actions 更新。
    沒有這個檔、或內容是 null 時，網頁照樣顯示 data/projects.js 的內容。 */
 window.PORTFOLIO_LIVE = {
- "generatedAt": "2026-12-03T18:08Z",
+ "generatedAt": "2026-12-04T08:32Z",
  "projects": {
   "acts-survivors": {
    "commits": 204,
@@ -42,30 +42,30 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-11-28"
   },
   "course": {
-   "commits": 140,
+   "commits": 142,
    "notes": [
+    "RepoDoctor 的公開入口",
     ".repodoctorignore",
-    "新頁面「團隊程式健檢＋工作坊」（checkup.html）",
-    "半日資安課「常見的搭配」、首頁工具區與頁尾加上這一頁的入口；sitemap 補上"
+    "新頁面「團隊程式健檢＋工作坊」（checkup.html）"
    ],
-   "notesDate": "2026-11-28",
+   "notesDate": "2026-12-04",
    "public": true,
-   "updated": "2026-11-28"
+   "updated": "2026-12-04"
   },
   "data-hub": {
-   "commits": 46,
+   "commits": 47,
    "public": false,
-   "updated": "2026-11-01"
+   "updated": "2026-12-04"
   },
   "event-portal": {
-   "commits": 693,
+   "commits": 699,
    "public": false,
-   "updated": "2026-11-29"
+   "updated": "2026-12-04"
   },
   "finance": {
-   "commits": 216,
+   "commits": 223,
    "public": false,
-   "updated": "2026-11-29"
+   "updated": "2026-12-04"
   },
   "fooding-hunter": {
    "commits": 49,
@@ -95,7 +95,7 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-11-27"
   },
   "repodoctor": {
-   "commits": 30,
+   "commits": 31,
    "notes": [
     "首頁改版：標題改成講痛點；免登入秒檢變成主要入口（登入健檢私人專案改成次要按鈕）；右邊放一張範例報告預覽（分數、分類分…",
     "拿 16 個真實專案健檢、逐條對答案後，修掉 4 類誤報",
@@ -103,7 +103,7 @@ window.PORTFOLIO_LIVE = {
    ],
    "notesDate": "2026-11-28",
    "public": true,
-   "updated": "2026-11-28"
+   "updated": "2026-12-04"
   },
   "secretary": {
    "commits": 32,
@@ -128,7 +128,7 @@ window.PORTFOLIO_LIVE = {
   }
  },
  "totals": {
-  "commits": 3217,
+  "commits": 3239,
   "repos": 27
  }
 };
