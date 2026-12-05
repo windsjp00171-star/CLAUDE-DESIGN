@@ -1,7 +1,7 @@
 /* 自動產生，請不要手改：scripts/update_live.py 每小時由 GitHub Actions 更新。
    沒有這個檔、或內容是 null 時，網頁照樣顯示 data/projects.js 的內容。 */
 window.PORTFOLIO_LIVE = {
- "generatedAt": "2026-12-05T01:47Z",
+ "generatedAt": "2026-12-05T10:39Z",
  "projects": {
   "acts-survivors": {
    "commits": 204,
@@ -63,9 +63,9 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-12-04"
   },
   "finance": {
-   "commits": 230,
+   "commits": 233,
    "public": false,
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   "fooding-hunter": {
    "commits": 49,
@@ -95,15 +95,15 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-11-27"
   },
   "repodoctor": {
-   "commits": 33,
+   "commits": 34,
    "notes": [
+    "使用者體驗走查後的修正",
     "報告頁「一次複製全部修復指令」",
-    "資料表上鎖（RLS）的判定分成兩種（使用者回報",
-    "範例報告跟著更新，總分改成照公式算出來的 59"
+    "資料表上鎖（RLS）的判定分成兩種（使用者回報"
    ],
-   "notesDate": "2026-12-04",
+   "notesDate": "2026-12-05",
    "public": true,
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   "secretary": {
    "commits": 32,
@@ -128,7 +128,7 @@ window.PORTFOLIO_LIVE = {
   }
  },
  "totals": {
-  "commits": 3267,
+  "commits": 3274,
   "repos": 27
  }
 };
