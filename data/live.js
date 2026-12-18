@@ -1,7 +1,7 @@
 /* 自動產生，請不要手改：scripts/update_live.py 每小時由 GitHub Actions 更新。
    沒有這個檔、或內容是 null 時，網頁照樣顯示 data/projects.js 的內容。 */
 window.PORTFOLIO_LIVE = {
- "generatedAt": "2026-12-18T06:32Z",
+ "generatedAt": "2026-12-18T13:50Z",
  "projects": {
   "acts-survivors": {
    "commits": 204,
@@ -15,15 +15,15 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-11-27"
   },
   "bible-book": {
-   "commits": 257,
+   "commits": 258,
    "notes": [
     "詞條庫新增約 900 個詞條，涵蓋創世記到啟示錄",
     "tools/sparks_diff.py",
     "單字詞「艾」可標（全經搜尋確認用法唯一）"
    ],
-   "notesDate": "2026-10-31",
+   "notesDate": "2026-12-18",
    "public": true,
-   "updated": "2026-11-27"
+   "updated": "2026-12-18"
   },
   "cell-reporter": {
    "commits": 155,
@@ -42,11 +42,11 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-11-28"
   },
   "course": {
-   "commits": 145,
+   "commits": 148,
    "notes": [
-    "課程全部免費開放",
-    "課程名稱加上辨識詞「EMMARK」",
-    "課程介紹頁「要自己付 AI 的費用嗎？」改成課程本身免費的說法"
+    "清掉「單元開放」留下的程式",
+    "tests/unit-access.test.js",
+    "資料庫 classes.open_until 欄位沒動（不改結構），只是不再讀取"
    ],
    "notesDate": "2026-12-18",
    "public": true,
@@ -128,7 +128,7 @@ window.PORTFOLIO_LIVE = {
   }
  },
  "totals": {
-  "commits": 3386,
+  "commits": 3398,
   "repos": 28
  }
 };
