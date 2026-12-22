@@ -1,7 +1,7 @@
 /* 自動產生，請不要手改：scripts/update_live.py 每小時由 GitHub Actions 更新。
    沒有這個檔、或內容是 null 時，網頁照樣顯示 data/projects.js 的內容。 */
 window.PORTFOLIO_LIVE = {
- "generatedAt": "2026-12-22T06:40Z",
+ "generatedAt": "2026-12-22T14:58Z",
  "projects": {
   "acts-survivors": {
    "commits": 204,
@@ -42,15 +42,15 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-11-28"
   },
   "course": {
-   "commits": 148,
+   "commits": 149,
    "notes": [
-    "清掉「單元開放」留下的程式",
-    "tests/unit-access.test.js",
-    "資料庫 classes.open_until 欄位沒動（不改結構），只是不再讀取"
+    "新頁面「你是資料的門神",
+    "半日資安課「常見的搭配」與頁尾、首頁頁尾加上入口；sitemap、llms.txt 補上；後台聯絡留言認得這一頁",
+    "清掉「單元開放」留下的程式"
    ],
-   "notesDate": "2026-12-18",
+   "notesDate": "2026-12-22",
    "public": true,
-   "updated": "2026-12-18"
+   "updated": "2026-12-22"
   },
   "data-hub": {
    "commits": 47,
@@ -128,7 +128,7 @@ window.PORTFOLIO_LIVE = {
   }
  },
  "totals": {
-  "commits": 3429,
+  "commits": 3436,
   "repos": 30
  }
 };
