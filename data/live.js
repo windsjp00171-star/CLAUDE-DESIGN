@@ -1,7 +1,7 @@
 /* 自動產生，請不要手改：scripts/update_live.py 每小時由 GitHub Actions 更新。
    沒有這個檔、或內容是 null 時，網頁照樣顯示 data/projects.js 的內容。 */
 window.PORTFOLIO_LIVE = {
- "generatedAt": "2026-12-23T01:22Z",
+ "generatedAt": "2026-12-23T08:45Z",
  "projects": {
   "acts-survivors": {
    "commits": 204,
@@ -58,14 +58,14 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-12-04"
   },
   "event-portal": {
-   "commits": 700,
+   "commits": 704,
    "public": false,
-   "updated": "2026-12-04"
+   "updated": "2026-12-23"
   },
   "finance": {
-   "commits": 286,
+   "commits": 287,
    "public": false,
-   "updated": "2026-12-18"
+   "updated": "2026-12-23"
   },
   "fooding-hunter": {
    "commits": 49,
@@ -106,15 +106,15 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-12-05"
   },
   "secretary": {
-   "commits": 32,
+   "commits": 366,
    "notes": [
-    "Dashboard 與服事表全面改版為「LINE 對話原生」風格",
-    "Dashboard 新增改成底部的聊天式輸入列，可直接打字送出；時間與專案可以展開填寫",
-    "編輯改成底部滑出面板，刪除移到面板內；可按 Esc 或點背景關閉"
+    "放寬到 300 秒後讀表仍然超時。讀表模型改用較少思考（low），150 秒沒回來就改用較快的模型再讀一次，兩次都不行…",
+    "後台服事表原本一次最多只讀 1000 筆（從最舊的開始），再多一兩季，最新的服事就會看不到，看起來像沒匯入。現在會分頁…",
+    "傳服事表 PDF 後只回「解析中…」就沒下文、資料沒寫入"
    ],
-   "notesDate": "2026-10-01",
+   "notesDate": "2026-12-23",
    "public": true,
-   "updated": "2026-11-27"
+   "updated": "2026-12-23"
   },
   "tianfu-diary": {
    "commits": 220,
@@ -128,7 +128,7 @@ window.PORTFOLIO_LIVE = {
   }
  },
  "totals": {
-  "commits": 3441,
+  "commits": 3786,
   "repos": 30
  }
 };
