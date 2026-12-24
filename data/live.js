@@ -1,7 +1,7 @@
 /* 自動產生，請不要手改：scripts/update_live.py 每小時由 GitHub Actions 更新。
    沒有這個檔、或內容是 null 時，網頁照樣顯示 data/projects.js 的內容。 */
 window.PORTFOLIO_LIVE = {
- "generatedAt": "2026-12-24T10:16Z",
+ "generatedAt": "2026-12-24T17:17Z",
  "projects": {
   "acts-survivors": {
    "commits": 204,
@@ -26,9 +26,9 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-12-18"
   },
   "cell-reporter": {
-   "commits": 158,
+   "commits": 159,
    "public": false,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "church-ms": {
    "commits": 324,
@@ -58,14 +58,14 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-12-04"
   },
   "event-portal": {
-   "commits": 706,
+   "commits": 710,
    "public": false,
    "updated": "2026-12-24"
   },
   "finance": {
-   "commits": 287,
+   "commits": 288,
    "public": false,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "fooding-hunter": {
    "commits": 49,
@@ -95,15 +95,15 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-11-27"
   },
   "repodoctor": {
-   "commits": 34,
+   "commits": 35,
    "notes": [
+    "文件與測試資料拿掉跟特定使用情境（教會系統）有關的字樣，改成通用說法",
     "使用者體驗走查後的修正",
-    "報告頁「一次複製全部修復指令」",
-    "資料表上鎖（RLS）的判定分成兩種（使用者回報"
+    "報告頁「一次複製全部修復指令」"
    ],
-   "notesDate": "2026-12-05",
+   "notesDate": "2026-12-24",
    "public": true,
-   "updated": "2026-12-05"
+   "updated": "2026-12-24"
   },
   "secretary": {
    "commits": 366,
@@ -117,7 +117,7 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-12-23"
   },
   "tianfu-diary": {
-   "commits": 221,
+   "commits": 224,
    "public": false,
    "updated": "2026-12-24"
   },
@@ -128,7 +128,7 @@ window.PORTFOLIO_LIVE = {
   }
  },
  "totals": {
-  "commits": 3818,
+  "commits": 3832,
   "repos": 30
  }
 };
