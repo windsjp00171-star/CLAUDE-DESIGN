@@ -1,7 +1,7 @@
 /* 自動產生，請不要手改：scripts/update_live.py 每小時由 GitHub Actions 更新。
    沒有這個檔、或內容是 null 時，網頁照樣顯示 data/projects.js 的內容。 */
 window.PORTFOLIO_LIVE = {
- "generatedAt": "2026-12-24T22:50Z",
+ "generatedAt": "2026-12-25T03:03Z",
  "projects": {
   "acts-survivors": {
    "commits": 204,
@@ -58,14 +58,14 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-12-04"
   },
   "event-portal": {
-   "commits": 710,
+   "commits": 711,
    "public": false,
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
   },
   "finance": {
-   "commits": 288,
+   "commits": 290,
    "public": false,
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
   },
   "fooding-hunter": {
    "commits": 49,
@@ -95,15 +95,15 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-11-27"
   },
   "repodoctor": {
-   "commits": 35,
+   "commits": 41,
    "notes": [
-    "文件與測試資料拿掉跟特定使用情境（教會系統）有關的字樣，改成通用說法",
-    "使用者體驗走查後的修正",
-    "報告頁「一次複製全部修復指令」"
+    "健檢途中任何沒接住的錯誤（例如資料庫欄位還沒加），現在都會把那次健檢標成失敗並請使用者重新健檢；原本會永遠卡在「掃描中」",
+    "「我的專案」的查詢失敗時（例如自動健檢的欄位還沒生效），原本會顯示「還沒有可以健檢的 repo」而專案明明在；現在退回…",
+    "自動健檢：在「我的專案」勾選後，worker 每次執行（約每 3 小時）會檢查主分支有沒有新的 commit，有的話自…"
    ],
-   "notesDate": "2026-12-24",
+   "notesDate": "2026-12-25",
    "public": true,
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
   },
   "secretary": {
    "commits": 366,
@@ -117,9 +117,9 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-12-23"
   },
   "tianfu-diary": {
-   "commits": 224,
+   "commits": 227,
    "public": false,
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
   },
   "zone-games": {
    "commits": 76,
@@ -128,7 +128,7 @@ window.PORTFOLIO_LIVE = {
   }
  },
  "totals": {
-  "commits": 3833,
+  "commits": 3846,
   "repos": 30
  }
 };
