@@ -115,6 +115,14 @@ window.PORTFOLIO = {
           liveUrl: "https://repodoctor-psi.vercel.app/", liveLabel: "免費健檢我的專案"
         },
         {
+          id: "ai-team", shot: "img/shots/ai-team.webp", weight: 2, name: "AI 子 agent 聊天群組", kind: "AI 發想團隊", isPrivate: false,
+          tagline: "你當老闆，十九位各有專長的 AI 員工在像 LINE 的群組裡吵點子，吵完直接做出能玩的粗樣品。",
+          tags: ["Claude Artifact", "多角色 AI 協作", "Vanilla JS", "聯網查資料"],
+          pro: ["流程分四段：發想、定案、製作、驗收。發想一輪就收成三個方向，由程式守住界線，不讓 AI 無限發散", "老闆用點選的下決定，決定會寫進專案白板，之後每個人都照白板做", "粗樣品先由程式自動試跑五秒，再由品管對照老闆的要求，沒做到就退件", "只有四個關鍵崗位用較強的模型，閒聊一次呼叫寫完整段；每個會花額度的動作都先標示", "別人複製一份就能用自己的 Claude 帳號玩，不需要交出 API 金鑰，彼此看不到對方的對話"],
+          faith: "這個工具和信仰沒有直接關係，但做它的人就是基督徒，做事的態度沒有兩樣：會花到別人額度的地方，先講清楚再讓人按。",
+          liveUrl: "https://claude.ai/artifact/WiEiySbmzFfRr8YYCPxdta", liveLabel: "打開看看"
+        },
+        {
           id: "secretary", weight: 1, name: "Emmark 小秘書", kind: "LINE Bot", isPrivate: true, repo: "emmask-secret",
           tagline: "用一句話記行程、待辦和帳，到點自動提醒，也能查服事表。",
           tags: ["LINE Messaging API", "Node.js", "Supabase", "Vercel", "Webhook"],
