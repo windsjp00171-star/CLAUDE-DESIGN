@@ -1,7 +1,7 @@
 /* 自動產生，請不要手改：scripts/update_live.py 每小時由 GitHub Actions 更新。
    沒有這個檔、或內容是 null 時，網頁照樣顯示 data/projects.js 的內容。 */
 window.PORTFOLIO_LIVE = {
- "generatedAt": "2026-12-27T23:49Z",
+ "generatedAt": "2026-12-28T06:20Z",
  "projects": {
   "acts-survivors": {
    "commits": 204,
@@ -42,15 +42,15 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-11-28"
   },
   "course": {
-   "commits": 149,
+   "commits": 159,
    "notes": [
-    "新頁面「你是資料的門神",
-    "半日資安課「常見的搭配」與頁尾、首頁頁尾加上入口；sitemap、llms.txt 補上；後台聯絡留言認得這一頁",
-    "清掉「單元開放」留下的程式"
+    "紙本講義重新排版，跟上「先做再說」的課程。每單元分三部分，各從新的一頁開始",
+    "第一頁的 QR code 直接帶到網頁上要複製的那段話，不用照著紙打字",
+    "名詞最多印 6 個；「點卡片看」「拉拉看」這種紙上做不到的句子不再印出來"
    ],
-   "notesDate": "2026-12-22",
+   "notesDate": "2026-12-28",
    "public": true,
-   "updated": "2026-12-22"
+   "updated": "2026-12-28"
   },
   "data-hub": {
    "commits": 47,
@@ -106,15 +106,15 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-12-25"
   },
   "secretary": {
-   "commits": 366,
+   "commits": 367,
    "notes": [
-    "放寬到 300 秒後讀表仍然超時。讀表模型改用較少思考（low），150 秒沒回來就改用較快的模型再讀一次，兩次都不行…",
-    "後台服事表原本一次最多只讀 1000 筆（從最舊的開始），再多一兩季，最新的服事就會看不到，看起來像沒匯入。現在會分頁…",
-    "傳服事表 PDF 後只回「解析中…」就沒下文、資料沒寫入"
+    "交給 Claude",
+    "提醒到點的卡片、存檔的卡片多一顆「🤖 交給 Claude」",
+    "「交給 Claude 內容」直接放進佇列，「佇列」看還有哪些沒做"
    ],
-   "notesDate": "2026-12-23",
+   "notesDate": "2026-12-28",
    "public": true,
-   "updated": "2026-12-23"
+   "updated": "2026-12-28"
   },
   "tianfu-diary": {
    "commits": 227,
@@ -128,7 +128,7 @@ window.PORTFOLIO_LIVE = {
   }
  },
  "totals": {
-  "commits": 3866,
+  "commits": 3882,
   "repos": 30
  }
 };
