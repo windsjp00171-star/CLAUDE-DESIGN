@@ -1,7 +1,7 @@
 /* 自動產生，請不要手改：scripts/update_live.py 每小時由 GitHub Actions 更新。
    沒有這個檔、或內容是 null 時，網頁照樣顯示 data/projects.js 的內容。 */
 window.PORTFOLIO_LIVE = {
- "generatedAt": "2026-12-29T23:33Z",
+ "generatedAt": "2026-12-30T06:16Z",
  "projects": {
   "acts-survivors": {
    "commits": 204,
@@ -58,9 +58,9 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-12-04"
   },
   "event-portal": {
-   "commits": 720,
+   "commits": 726,
    "public": false,
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   "finance": {
    "commits": 294,
@@ -95,15 +95,15 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-11-27"
   },
   "repodoctor": {
-   "commits": 41,
+   "commits": 52,
    "notes": [
-    "健檢途中任何沒接住的錯誤（例如資料庫欄位還沒加），現在都會把那次健檢標成失敗並請使用者重新健檢；原本會永遠卡在「掃描中」",
-    "「我的專案」的查詢失敗時（例如自動健檢的欄位還沒生效），原本會顯示「還沒有可以健檢的 repo」而專案明明在；現在退回…",
-    "自動健檢：在「我的專案」勾選後，worker 每次執行（約每 3 小時）會檢查主分支有沒有新的 commit，有的話自…"
+    "網站正式網址改成 https",
+    "新增公開的費用說明頁 /pricing",
+    "使用條款補上費用、付款與退款；隱私權政策補上付款紀錄與綠界；退款規則只寫在 web/lib/legal.ts 一處"
    ],
-   "notesDate": "2026-12-25",
+   "notesDate": "2026-12-30",
    "public": true,
-   "updated": "2026-12-25"
+   "updated": "2026-12-30"
   },
   "secretary": {
    "commits": 367,
@@ -128,7 +128,7 @@ window.PORTFOLIO_LIVE = {
   }
  },
  "totals": {
-  "commits": 3900,
+  "commits": 3918,
   "repos": 30
  }
 };
