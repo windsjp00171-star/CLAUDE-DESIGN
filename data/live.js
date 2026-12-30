@@ -1,7 +1,7 @@
 /* 自動產生，請不要手改：scripts/update_live.py 每小時由 GitHub Actions 更新。
    沒有這個檔、或內容是 null 時，網頁照樣顯示 data/projects.js 的內容。 */
 window.PORTFOLIO_LIVE = {
- "generatedAt": "2026-12-30T06:16Z",
+ "generatedAt": "2026-12-30T14:24Z",
  "projects": {
   "acts-survivors": {
    "commits": 204,
@@ -58,7 +58,7 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-12-04"
   },
   "event-portal": {
-   "commits": 726,
+   "commits": 730,
    "public": false,
    "updated": "2026-12-30"
   },
@@ -95,11 +95,11 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-11-27"
   },
   "repodoctor": {
-   "commits": 52,
+   "commits": 56,
    "notes": [
-    "網站正式網址改成 https",
-    "新增公開的費用說明頁 /pricing",
-    "使用條款補上費用、付款與退款；隱私權政策補上付款紀錄與綠界；退款規則只寫在 web/lib/legal.ts 一處"
+    "試用＋受邀的全站每日花費上限從 NT$60 降到 NT$20（每天大約一次），付費的不受影響；有流量後再調回",
+    "首頁新增精簡比較表",
+    "/admin 最上面新增「AI 花費」"
    ],
    "notesDate": "2026-12-30",
    "public": true,
@@ -128,7 +128,7 @@ window.PORTFOLIO_LIVE = {
   }
  },
  "totals": {
-  "commits": 3918,
+  "commits": 3927,
   "repos": 30
  }
 };
