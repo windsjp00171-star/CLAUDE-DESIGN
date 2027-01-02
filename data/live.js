@@ -1,7 +1,7 @@
 /* 自動產生，請不要手改：scripts/update_live.py 每小時由 GitHub Actions 更新。
    沒有這個檔、或內容是 null 時，網頁照樣顯示 data/projects.js 的內容。 */
 window.PORTFOLIO_LIVE = {
- "generatedAt": "2027-01-01T22:43Z",
+ "generatedAt": "2027-01-02T03:27Z",
  "projects": {
   "acts-survivors": {
    "commits": 204,
@@ -58,9 +58,9 @@ window.PORTFOLIO_LIVE = {
    "updated": "2026-12-04"
   },
   "event-portal": {
-   "commits": 740,
+   "commits": 741,
    "public": false,
-   "updated": "2026-12-31"
+   "updated": "2027-01-02"
   },
   "finance": {
    "commits": 294,
@@ -128,7 +128,7 @@ window.PORTFOLIO_LIVE = {
   }
  },
  "totals": {
-  "commits": 3945,
+  "commits": 3947,
   "repos": 30
  }
 };
